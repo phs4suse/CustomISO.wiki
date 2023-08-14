@@ -27,6 +27,7 @@ Requires:
 Save the changes to a new file -- `isolinux.template`
 
 Example:  
+-- variables: `customHost`, `customIp`, and `customGw` used in this example are required for the scripted method below. For manually creating a boot ISO, replace those variables with your info.
 
 `default Autoyast ## Customized`  
 
@@ -36,7 +37,7 @@ Example:
 
 `   kernel Linux`  
 
-`   append initrd=initrd showopts hostname=<custom_hostname> netdevice=eth0 hostip=10.168.1.201/24`     `gateway=10.168.1.254 Nameserver=10.168.1.254 install=http://<suma_server>/ks/dist/sle15sp4`  
+`   append initrd=initrd showopts hostname=customHost netdevice=eth0 hostip=customIp/24`     `gateway=customGw Nameserver=10.168.1.254 install=http://<suma_server>/ks/dist/sle15sp4`  
 
 `autoyast=http://<suma_server>/ks/cfg/org/1/label/sles15sp4-from-scratch`  
  
