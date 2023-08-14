@@ -2,7 +2,8 @@ Welcome to the CustomISO wiki!
 ## Autobuild SLE Virtual Machines with custom hostname and IP address.
 Requires:
 * SUMA Autoinstallation Distribution. https://documentation.suse.com/suma/4.3/en/suse-manager/client-configuration/autoinst-distributions.html
-* SUMA Autoinstallation Profile. https://documentation.suse.com/suma/4.3/en/suse-manager/client-configuration/autoinst-profiles.html
+* SUMA Autoinstallation Profile. https://documentation.suse.com/suma/4.3/en/suse-manager/client-configuration/autoinst-profiles.html  
+** sample profile -- https://github.com/dvosburg/manager-build-profiles/blob/master/AutoYaST/SLES-15-SP4-installation/sles15sp4-from-scratch.xml
 * SLE15sp4 full ISO
 
 ### Mini ISO instructions
